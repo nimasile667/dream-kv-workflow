@@ -1,0 +1,205 @@
+[
+  {
+    "name": "梦幻西游手游 · 活动专题",
+    "url": "https://my.163.com/",
+    "group": "网易官方",
+    "role": "发布页参考",
+    "note": "从官网版本、周年庆、联动专题取首屏，记录专题固定链接。"
+  },
+  {
+    "name": "梦幻西游电脑版 · 品牌联动",
+    "url": "https://xyq.163.com/",
+    "group": "网易官方",
+    "role": "发布页参考",
+    "note": "收敦煌、节庆或器物主题的官宣画面，保留电脑版标识。"
+  },
+  {
+    "name": "阴阳师 · 式神与皮肤新闻",
+    "url": "https://yys.163.com/news/",
+    "group": "网易官方",
+    "role": "发布页参考",
+    "note": "找新皮肤与式神立绘、竖版题字，记录每个发布页。"
+  },
+  {
+    "name": "逆水寒手游 · 版本新闻",
+    "url": "https://h.163.com/news/",
+    "group": "网易官方",
+    "role": "发布页参考",
+    "note": "优先外观首曝、江湖社交及跨品牌联动。"
+  },
+  {
+    "name": "倩女幽魂手游 · 品牌与时装",
+    "url": "https://qnm.163.com/news/",
+    "group": "网易官方",
+    "role": "发布页参考",
+    "note": "关注文化主题、双人时装和巨型神兽构图。"
+  },
+  {
+    "name": "王者荣耀 · 英雄展示",
+    "url": "https://pvp.qq.com/web201605/herolist.shtml",
+    "group": "腾讯官方",
+    "role": "发布页参考",
+    "note": "逐英雄查皮肤原画，搭配皮肤首发宣传专题选构图。"
+  },
+  {
+    "name": "洛克王国：世界 · 活动专题",
+    "url": "https://rocom.qq.com/",
+    "group": "腾讯官方",
+    "role": "发布页参考",
+    "note": "找新赛季的精灵互动、单卖点活动卡。"
+  },
+  {
+    "name": "QQ飞车手游 · 官方壁纸库",
+    "url": "https://speedm.qq.com/act/a20220407bizhi/index.shtml",
+    "group": "腾讯官方",
+    "role": "发布页参考",
+    "note": "横竖切换，重点筛坐骑、伙伴和时装的单焦点壁纸。"
+  },
+  {
+    "name": "天涯明月刀手游 · 赛季专题",
+    "url": "https://ty.qq.com/",
+    "group": "腾讯官方",
+    "role": "发布页参考",
+    "note": "找赛季主题和武侠相逢，保存对应赛季详情页。"
+  },
+  {
+    "name": "QQ炫舞手游 · 活动与时装",
+    "url": "https://x5m.qq.com/",
+    "group": "腾讯官方",
+    "role": "发布页参考",
+    "note": "选时装大字报、舞台海报，裁取专题首屏时注明。"
+  },
+  {
+    "name": "幻唐志：逍遥外传 · 壁纸原画",
+    "url": "https://htzsy.duoyi.com/wallpaper/",
+    "group": "回合制竞品",
+    "role": "发布页参考",
+    "note": "从手机及电脑壁纸专区找神兽、情缘与长安群像。"
+  },
+  {
+    "name": "梦想世界系列 · 新服与活动",
+    "url": "https://mx3d.duoyi.com/",
+    "group": "回合制竞品",
+    "role": "发布页参考",
+    "note": "横向活动头图及宠物促销布局，可沿产品导航查系列兄弟作。"
+  },
+  {
+    "name": "苹果中国区 · 编辑故事",
+    "url": "https://apps.apple.com/cn/iphone/today",
+    "group": "商店平台",
+    "role": "发布页参考",
+    "note": "Today 进入游戏故事，用封面 picture 的图源，保留故事 ID。"
+  },
+  {
+    "name": "TapTap · 游戏活动页",
+    "url": "https://www.taptap.cn/game-event/10927",
+    "group": "商店平台",
+    "role": "发布页参考",
+    "note": "按游戏名寻找本周活动详情，取头图并记录活动 ID。"
+  },
+  {
+    "name": "Google Play · 游戏商品页",
+    "url": "https://play.google.com/store/apps/details?id=tw.com.iwplay.mhxzxhk&hl=zh_TW&gl=HK",
+    "group": "商店平台",
+    "role": "发布页参考",
+    "note": "核实开发者并保存商品宣传截图，地区及语言随来源记录。"
+  },
+  {
+    "name": "诗悦 · 长安幻想官网",
+    "url": "https://cahx.shiyue.com/home/",
+    "group": "回合制竞品",
+    "role": "发布页参考",
+    "note": "从首屏专题及新闻找新妖灵、周年、时装或捉妖营销图。"
+  },
+  {
+    "name": "完美世界 · 梦幻新诛仙官网",
+    "url": "https://mhxzx.wanmei.com/m/main.html",
+    "group": "回合制竞品",
+    "role": "发布页参考",
+    "note": "游戏更新和活动正文常提供人物时装、灵兽、大字报图，单条核对。"
+  },
+  {
+    "name": "淘乐 · 桃花源记官网",
+    "url": "https://www.leyoo.com/indexs.html",
+    "group": "回合制竞品",
+    "role": "发布页参考",
+    "note": "回合端游参照，活动专题、高品质官图与官方壁纸优先。"
+  },
+  {
+    "name": "西山居 · 剑网3官方活动",
+    "url": "https://jx3.xoyo.com/index/",
+    "group": "厂商官方",
+    "role": "发布页参考",
+    "note": "从首页新品和主题活动找古风服装、发饰、江湖群像。"
+  },
+  {
+    "name": "Infold · 暖暖系列官方",
+    "url": "https://www.infoldgames.com/en/home",
+    "group": "厂商官方",
+    "role": "发现后回溯",
+    "note": "从官方产品入口进入对应游戏新闻，取版本衣装美宣并标明地区。"
+  },
+  {
+    "name": "HoYoverse · 原神官方新闻",
+    "url": "https://genshin.hoyoverse.com/en/news",
+    "group": "厂商官方",
+    "role": "发布页参考",
+    "note": "查角色预告、节庆版本、配色海报，记录带文章编号的发布页。"
+  },
+  {
+    "name": "小米游戏中心 · 游戏展示图",
+    "url": "https://game.xiaomi.com/game/62323335",
+    "group": "安卓渠道",
+    "role": "发布页参考",
+    "note": "从游戏介绍中筛宣传截图与活动头图，排除用户评论图片。"
+  },
+  {
+    "name": "好游快爆 · 安卓产品页",
+    "url": "https://m.3839.com/a/131554.htm",
+    "group": "安卓渠道",
+    "role": "发布页参考",
+    "note": "从产品页取游戏介绍中的截图，型号、版面按渠道样张记录。"
+  },
+  {
+    "name": "哔哩哔哩游戏中心 · 安卓专区",
+    "url": "https://www.biligame.com/detail/?id=104070",
+    "group": "安卓渠道",
+    "role": "发布页参考",
+    "note": "从详情页宣传位取图，区分开发者物料、游戏展示图和玩家动态。"
+  },
+  {
+    "name": "苹果中国区 · 游戏商品展示",
+    "url": "https://apps.apple.com/cn/app/id6502622479",
+    "group": "商店平台",
+    "role": "发布页参考",
+    "note": "从应用产品页核实发行商，分别记录应用内活动卡与商品截图。"
+  },
+  {
+    "name": "TapTap · 开发者公告与活动线索",
+    "url": "https://www.taptap.cn/app/209601/all-info",
+    "group": "厂商社区",
+    "role": "发现后回溯",
+    "note": "从游戏官方论坛按开发者身份找发布帖，社区搬运回溯官宣。"
+  },
+  {
+    "name": "Steam · 开发者公告与媒体库",
+    "url": "https://store.steampowered.com/news/app/3164330",
+    "group": "商店平台",
+    "role": "发布页参考",
+    "note": "筛暖暖的开发者版本公告与促销主图，注明 Steam 发行商公告渠道。"
+  },
+  {
+    "name": "PlayStation.Blog · 开发者专题",
+    "url": "https://blog.zh-hant.playstation.com/2024/05/31/20240531-infinitynikki/",
+    "group": "平台编辑",
+    "role": "发布页参考",
+    "note": "以开发者署名及平台原文为依据，收跨端女性向时装和角色包装。"
+  },
+  {
+    "name": "苹果编辑 · 游戏更新推荐合集",
+    "url": "https://apps.apple.com/cn/iphone/story/id1860769198",
+    "group": "平台编辑",
+    "role": "发现后回溯",
+    "note": "更新合集用来找新角色、新活动，再进入单游来源提取独立素材。"
+  }
+]

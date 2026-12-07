@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+数据/
+知识库/
+*.sqlite*

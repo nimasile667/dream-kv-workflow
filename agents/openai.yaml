@@ -1,0 +1,4 @@
+interface:
+  display_name: "梦手 KV 制作与审核"
+  short_description: "从竞品选图、文案核实和分层出图，到双看板审核及偏好收录"
+  default_prompt: "使用 $dream-kv-workflow，按本次简报和已确认参考制作梦手 KV，并把需要我审核的内容停在对应环节。"
